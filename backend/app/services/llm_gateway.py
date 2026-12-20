@@ -10,8 +10,8 @@ class LLMGateway:
     """Centralized LLM gateway with Gemini integration, budget control, and safety measures"""
     
     def __init__(self):
-        # Initialize Gemini with the provided API key
-        self.api_key = os.getenv("GEMINI_API_KEY", "AIzaSyCl9AJ7v7r49_AotBUDWVq3VpXVqwnEYwI")
+        # Set GEMINI_API_KEY in the environment (see .env.example)
+        self.api_key = os.getenv("GEMINI_API_KEY")
         genai.configure(api_key=self.api_key)
         
         # Model configuration
